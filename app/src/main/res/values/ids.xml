@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="recyclerView" type="id">recyclerView</item>
+    <item name="fabAdd" type="id">fadAdd</item>
+    <item name="recyclerComptes" type="id">recyclerComptes</item>
+</resources>
